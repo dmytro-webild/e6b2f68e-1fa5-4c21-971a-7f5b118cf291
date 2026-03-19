@@ -81,7 +81,7 @@ export default function LandingPage() {
           useInvertedBackground={false}
           features={[
             {
-              title: "Web Design & Development",              description: "Research-informed interfaces built in Webflow and WordPress. Responsive, fast, and conversion-optimized.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg",              imageAlt: "Web design and development showcase",              buttonIcon: ArrowRight,
+              title: "Web Design & Development",              description: "Research-informed interfaces built in Webflow and WordPress. Responsive, fast, and conversion-optimized.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg?_wi=1",              imageAlt: "Web design and development showcase",              buttonIcon: ArrowRight,
               buttonHref: "#services"
             },
             {
@@ -93,7 +93,7 @@ export default function LandingPage() {
               buttonHref: "#services"
             },
             {
-              title: "PR & Marketing",              description: "Brand presence that earns attention, not just impressions. Strategic campaigns that build authority and drive growth.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg",              imageAlt: "PR and marketing strategy campaign",              buttonIcon: ArrowRight,
+              title: "PR & Marketing",              description: "Brand presence that earns attention, not just impressions. Strategic campaigns that build authority and drive growth.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg?_wi=2",              imageAlt: "PR and marketing strategy campaign",              buttonIcon: ArrowRight,
               buttonHref: "#services"
             }
           ]}
@@ -136,16 +136,16 @@ export default function LandingPage() {
           animationType="slide-up"
           products={[
             {
-              id: "rock-master",              name: "Rock Master Countertops",              price: "E-commerce / Webflow",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "Rock Master Countertops e-commerce website"
+              id: "rock-master",              name: "Rock Master Countertops",              price: "E-commerce / Webflow",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=1",              imageAlt: "Rock Master Countertops e-commerce website"
             },
             {
-              id: "cherry-rewards",              name: "CHERRY Rewards",              price: "Telegram / Growth System",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "CHERRY Rewards gamified UX platform"
+              id: "cherry-rewards",              name: "CHERRY Rewards",              price: "Telegram / Growth System",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=2",              imageAlt: "CHERRY Rewards gamified UX platform"
             },
             {
-              id: "warrior-cats",              name: "Warrior Cats",              price: "Game UI / TON Wallet",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "Warrior Cats battle game interface"
+              id: "warrior-cats",              name: "Warrior Cats",              price: "Game UI / TON Wallet",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=3",              imageAlt: "Warrior Cats battle game interface"
             },
             {
-              id: "course-center",              name: "Course Center",              price: "LMS / Gamification",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "Course Center e-learning platform"
+              id: "course-center",              name: "Course Center",              price: "LMS / Gamification",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=4",              imageAlt: "Course Center e-learning platform"
             }
           ]}
           buttons={[
