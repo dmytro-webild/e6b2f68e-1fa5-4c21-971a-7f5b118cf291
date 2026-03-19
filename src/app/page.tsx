@@ -59,10 +59,10 @@ export default function LandingPage() {
           imageAlt="DeNitro digital agency creative workspace"
           mediaAnimation="slide-up"
           marqueeItems={[
-            { text: "Design + Development", icon: "Zap" },
-            { text: "PR & Marketing", icon: "Megaphone" },
-            { text: "SEO/GEO", icon: "Search" },
-            { text: "Brand Design", icon: "Palette" }
+            { text: "Design + Development", icon: Zap },
+            { text: "PR & Marketing", icon: Megaphone },
+            { text: "SEO/GEO", icon: Search },
+            { text: "Brand Design", icon: Palette }
           ]}
           marqueeSpeed={35}
           showMarqueeCard={true}
@@ -81,7 +81,7 @@ export default function LandingPage() {
           useInvertedBackground={false}
           features={[
             {
-              title: "Web Design & Development",              description: "Research-informed interfaces built in Webflow and WordPress. Responsive, fast, and conversion-optimized.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg?_wi=1",              imageAlt: "Web design and development showcase",              buttonIcon: ArrowRight,
+              title: "Web Design & Development",              description: "Research-informed interfaces built in Webflow and WordPress. Responsive, fast, and conversion-optimized.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg",              imageAlt: "Web design and development showcase",              buttonIcon: ArrowRight,
               buttonHref: "#services"
             },
             {
@@ -93,7 +93,7 @@ export default function LandingPage() {
               buttonHref: "#services"
             },
             {
-              title: "PR & Marketing",              description: "Brand presence that earns attention, not just impressions. Strategic campaigns that build authority and drive growth.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg?_wi=2",              imageAlt: "PR and marketing strategy campaign",              buttonIcon: ArrowRight,
+              title: "PR & Marketing",              description: "Brand presence that earns attention, not just impressions. Strategic campaigns that build authority and drive growth.",              imageSrc: "http://img.b2bpic.net/free-psd/style-design-template-web_23-2149197351.jpg",              imageAlt: "PR and marketing strategy campaign",              buttonIcon: ArrowRight,
               buttonHref: "#services"
             }
           ]}
@@ -136,16 +136,16 @@ export default function LandingPage() {
           animationType="slide-up"
           products={[
             {
-              id: "rock-master",              name: "Rock Master Countertops",              price: "E-commerce / Webflow",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=1",              imageAlt: "Rock Master Countertops e-commerce website"
+              id: "rock-master",              name: "Rock Master Countertops",              price: "E-commerce / Webflow",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "Rock Master Countertops e-commerce website"
             },
             {
-              id: "cherry-rewards",              name: "CHERRY Rewards",              price: "Telegram / Growth System",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=2",              imageAlt: "CHERRY Rewards gamified UX platform"
+              id: "cherry-rewards",              name: "CHERRY Rewards",              price: "Telegram / Growth System",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "CHERRY Rewards gamified UX platform"
             },
             {
-              id: "warrior-cats",              name: "Warrior Cats",              price: "Game UI / TON Wallet",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=3",              imageAlt: "Warrior Cats battle game interface"
+              id: "warrior-cats",              name: "Warrior Cats",              price: "Game UI / TON Wallet",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "Warrior Cats battle game interface"
             },
             {
-              id: "course-center",              name: "Course Center",              price: "LMS / Gamification",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg?_wi=4",              imageAlt: "Course Center e-learning platform"
+              id: "course-center",              name: "Course Center",              price: "LMS / Gamification",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coloured-envelopes-success-plan-writings-magnifying-glass-spiral-notebook-gray-sand-background_179666-19963.jpg",              imageAlt: "Course Center e-learning platform"
             }
           ]}
           buttons={[
@@ -238,13 +238,13 @@ export default function LandingPage() {
           animationType="slide-up"
           blogs={[
             {
-              id: "seo-lawyers",              category: "SEO",              title: "The Ultimate Guide to SEO for Lawyers and Law Firms (2026)",              excerpt: "The legal industry is one of the most competitive markets in search. Discover how law firms can use data-driven local and technical SEO to outrank competitors and secure high-value clients.",              imageSrc: "http://img.b2bpic.net/free-photo/analyzing-market-situation_1098-19491.jpg",              imageAlt: "SEO guide for law firms",              authorName: "DeNitro Team",              authorAvatar: "http://img.b2bpic.net/free-photo/closeup-confident-asian-man-with-arms-crossed_1262-884.jpg",              date: "Mar 06, 2026"
+              id: "seo-lawyers",              category: "SEO",              title: "The Ultimate Guide to SEO for Lawyers and Law Firms (2026)",              excerpt: "The legal industry is one of the most competitive markets in search. Discover how law firms can use data-driven local and technical SEO to outrank competitors and secure high-value clients.",              imageSrc: "http://img.b2bpic.net/free-photo/analyzing-market-situation_1098-19491.jpg",              imageAlt: "SEO guide for law firms",              authorName: "DeNitro Team",              authorAvatar: "http://img.b2bpic.net/free-photo/closeup-confident-asian-man-with-arms-crossed_1262-884.jpg",              date: "Mar 06, 2026",              onBlogClick: undefined
             },
             {
-              id: "restaurants",              category: "Web Design",              title: "Web Design for Restaurants: How to Turn Visitors into Diners (2026)",              excerpt: "Your restaurant's website is your digital storefront. Learn how to optimize menus, streamline the booking process, and improve local SEO to turn website visitors into loyal diners.",              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-self-employed-woman-enjoying-free-wireless-internet-connection-sitting-front-generic-laptop-outdoor-cafe-joyful-female-using-notebook-computer-lunch-sidewalk-restaurant_273609-1925.jpg",              imageAlt: "Restaurant web design best practices",              authorName: "DeNitro Team",              authorAvatar: "http://img.b2bpic.net/free-photo/successful-business-woman-with-arms-crossed-isolated-whit_1391-39.jpg",              date: "Mar 06, 2026"
+              id: "restaurants",              category: "Web Design",              title: "Web Design for Restaurants: How to Turn Visitors into Diners (2026)",              excerpt: "Your restaurant's website is your digital storefront. Learn how to optimize menus, streamline the booking process, and improve local SEO to turn website visitors into loyal diners.",              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-self-employed-woman-enjoying-free-wireless-internet-connection-sitting-front-generic-laptop-outdoor-cafe-joyful-female-using-notebook-computer-lunch-sidewalk-restaurant_273609-1925.jpg",              imageAlt: "Restaurant web design best practices",              authorName: "DeNitro Team",              authorAvatar: "http://img.b2bpic.net/free-photo/successful-business-woman-with-arms-crossed-isolated-whit_1391-39.jpg",              date: "Mar 06, 2026",              onBlogClick: undefined
             },
             {
-              id: "website-cost",              category: "Strategy",              title: "How Much Does a Professional Website Cost in Germany in 2026?",              excerpt: "A realistic breakdown of professional website costs in Germany for 2026—what drives prices up or down, typical ranges, and how to choose the right partner.",              imageSrc: "http://img.b2bpic.net/free-photo/person-looking-finance-graphs_52683-116610.jpg",              imageAlt: "Website cost breakdown Germany 2026",              authorName: "DeNitro Team",              authorAvatar: "http://img.b2bpic.net/free-photo/close-up-competitive-employee_1098-2870.jpg",              date: "Mar 04, 2026"
+              id: "website-cost",              category: "Strategy",              title: "How Much Does a Professional Website Cost in Germany in 2026?",              excerpt: "A realistic breakdown of professional website costs in Germany for 2026—what drives prices up or down, typical ranges, and how to choose the right partner.",              imageSrc: "http://img.b2bpic.net/free-photo/person-looking-finance-graphs_52683-116610.jpg",              imageAlt: "Website cost breakdown Germany 2026",              authorName: "DeNitro Team",              authorAvatar: "http://img.b2bpic.net/free-photo/close-up-competitive-employee_1098-2870.jpg",              date: "Mar 04, 2026",              onBlogClick: undefined
             }
           ]}
           buttons={[
