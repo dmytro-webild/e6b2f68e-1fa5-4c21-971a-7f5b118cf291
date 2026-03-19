@@ -59,10 +59,10 @@ export default function LandingPage() {
           imageAlt="DeNitro digital agency creative workspace"
           mediaAnimation="slide-up"
           marqueeItems={[
-            { text: "Design + Development", icon: Zap },
-            { text: "PR & Marketing", icon: Megaphone },
-            { text: "SEO/GEO", icon: Search },
-            { text: "Brand Design", icon: Palette }
+            { type: "text-icon", text: "Design + Development", icon: Zap },
+            { type: "text-icon", text: "PR & Marketing", icon: Megaphone },
+            { type: "text-icon", text: "SEO/GEO", icon: Search },
+            { type: "text-icon", text: "Brand Design", icon: Palette }
           ]}
           marqueeSpeed={35}
           showMarqueeCard={true}
@@ -234,7 +234,6 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           textboxLayout="default"
           useInvertedBackground={true}
-          gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
           blogs={[
             {
